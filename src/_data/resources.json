@@ -2549,6 +2549,12 @@
 			"url": "https://mouseless.click/"
 		},
 		{
+			"title": "Clickless",
+			"description": "Control the desktop pointer from the keyboard using recursive two-letter target grids and Vi-style H/J/K/L movement.",
+			"additional": "Shivam Mahajan",
+			"url": "https://github.com/smresponsibilities/clickless"
+		},
+		{
 			"title": "Solid Start",
 			"description": "Are you a person that makes digital things for other people? Awesome—because this page is all about making things for people.",
 			"additional": "Erik Kroes",
